@@ -65,6 +65,11 @@ document.getElementById("contact-form").addEventListener("submit", function (e) 
       console.log(error);
       alert("Error ❌");
     });
+    let targetLink = document.querySelector('header nav a[href*=' + id + ']');
+if (targetLink) {
+    targetLink.classList.add('active');
+}
+
 
   const formData = new FormData(form);
   console.log("NAME:", formData.get("name"));
