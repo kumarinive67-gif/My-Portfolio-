@@ -1103,3 +1103,32 @@ span {
 .project-box .btn:hover {
     color: var(--main-color);
 }
+/* 1. Email Subject box-ah full width-la match panna */
+#contact .input-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.4rem;
+}
+
+#contact .input-box .input-field {
+    flex: 1 1 100%;
+    width: 100%;
+    max-width: 100%;
+}
+
+/* 2. GitHub & LinkedIn icons-ah textarea-kku keela / Submit-kku keela kondu vara */
+#contact .textarea-field {
+    position: relative;
+    z-index: 1;
+    margin-bottom: 2rem;
+}
+
+#contact .home-sci {
+    position: static !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 2.2rem;
+    clear: both;
+}
