@@ -1118,19 +1118,3 @@ span {
     visibility: visible !important;
 }
 
-/* Chrome/Android autofill black/white override */
-#contact input:-webkit-autofill,
-#contact input:-webkit-autofill:hover,
-#contact input:-webkit-autofill:focus,
-#contact textarea:-webkit-autofill {
-    -webkit-text-fill-color: #ededed !important;
-    -webkit-box-shadow: 0 0 0px 1000px #081b29 inset !important;
-    border: 0.2rem solid #00abf0 !important;
-    transition: background-color 5000s ease-in-out 0s !important;
-}
-
-/* Hidden access_key input eppavum hide-ah irukka */
-#contact input[type="hidden"] {
-    display: none !important;
-}
-
