@@ -1103,32 +1103,3 @@ span {
 .project-box .btn:hover {
     color: var(--main-color);
 }
-
-/* Contact form-la irukkura ellaa visible inputs-kum ore blue/dark transition */
-#contact .input-box .input-field input,
-#contact .input-box .input-field input:focus,
-#contact .input-box .input-field input:valid,
-#contact .input-box .input-field input:not(:placeholder-shown),
-#contact form input:not([type="hidden"]),
-#contact form textarea {
-    background: #081b29 !important;
-    color: #ededed !important;
-    border: 0.2rem solid #00abf0 !important;
-    opacity: 1 !important;
-    visibility: visible !important;
-}
-#contact .input-box .input-field input,
-#contact .input-box .input-field textarea {
-    background: #081b29 !important;
-    color: #ededed !important;
-    border: 0.2rem solid #00abf0 !important;
-    transition: border-color 0.35s ease, box-shadow 0.35s ease, background-color 0.35s ease !important;
-}
-
-#contact .input-box .input-field input:focus,
-#contact .input-box .input-field textarea:focus {
-    border-color: #38bdf8 !important;
-    box-shadow: 0 0 10px rgba(0, 171, 240, 0.45) !important;
-    outline: none !important;
-    }
-
