@@ -1123,3 +1123,13 @@ span {
     grid-template-columns: 1fr !important;
     gap: 1.4rem !important;
 }
+/* Your Message (textarea) full-width fix */
+#contact form .textarea-field,
+#contact form .textarea-field textarea {
+    display: block !important;
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+    flex: 0 0 100% !important;
+    box-sizing: border-box !important;
+}
