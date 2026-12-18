@@ -252,7 +252,36 @@
       
     <div class="btn-box btns">
       <button type="submit" class="btn">Submit</button>
-    </div>      
+    </div>   
+
+    <section id="contact" class="contact">
+  <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+
+    <div class="mb-6">
+      <label for="name" class="block mb-2 text-sm text-gray-600 dark:text-gray-400">Your Name</label>
+      <input type="text" name="name" id="name" placeholder="Your Name" class="w-full px-3 py-2 placeholder-gray-300 border border-gray-300 rounded-md focus:outline-none focus:ring focus:ring-indigo-100 focus:border-indigo-300 dark:bg-gray-700 dark:text-white dark:placeholder-gray-500 dark:border-gray-600 dark:focus:ring-gray-900 dark:focus:border-gray-500" required>
+    </div>
+
+    <div class="mb-6">
+      <label for="email" class="block mb-2 text-sm text-gray-600 dark:text-gray-400">Email Address</label>
+      <input type="email" name="email" id="email" placeholder="you@example.com" class="w-full px-3 py-2 placeholder-gray-300 border border-gray-300 rounded-md focus:outline-none focus:ring focus:ring-indigo-100 focus:border-indigo-300 dark:bg-gray-700 dark:text-white dark:placeholder-gray-500 dark:border-gray-600 dark:focus:ring-gray-900 dark:focus:border-gray-500" required>
+    </div>
+
+    <div class="mb-6">
+      <label for="message" class="block mb-2 text-sm text-gray-600 dark:text-gray-400">Your Message</label>
+      <textarea rows="5" name="message" id="message" placeholder="Your Message" class="w-full px-3 py-2 placeholder-gray-300 border border-gray-300 rounded-md focus:outline-none focus:ring focus:ring-indigo-100 focus:border-indigo-300 dark:bg-gray-700 dark:text-white dark:placeholder-gray-500 dark:border-gray-600 dark:focus:ring-gray-900 dark:focus:border-gray-500" required></textarea>
+    </div>
+
+    <div class="mb-6">
+      <button type="submit" class="w-full px-3 py-4 text-white bg-indigo-500 rounded-md focus:bg-indigo-600 focus:outline-none">
+        Send Message
+      </button>
+    </div>
+
+    <p class="text-base text-center text-gray-400" id="result"></p>
+  </form>
+    </section> 
   </form>
 
   <!-- Social Links -->
