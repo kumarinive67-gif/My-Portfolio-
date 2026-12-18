@@ -1103,25 +1103,23 @@ span {
 .project-box .btn:hover {
     color: var(--main-color);
 }
-/* Contact form: Email Subject full width + icons below Submit */
-#contact .input-box .input-field,
-#contact .input-box .input-field:nth-child(n),
-#contact .textarea-field {
-    flex: 0 0 100% !important;
+/* Email Subject & Message box full-width override */
+#contact form .input-box,
+#contact form .input-box .input-field,
+#contact form .input-box .input-field > input,
+#contact form .textarea-field,
+#contact form .textarea-field > textarea {
+    display: block !important;
+    grid-column: 1 / -1 !important;
+    flex: 1 1 100% !important;
     width: 100% !important;
+    min-width: 100% !important;
     max-width: 100% !important;
+    box-sizing: border-box !important;
 }
 
-#contact .home-sci {
-    position: static !important;
-    inset: auto !important;
-    float: none !important;
-    clear: both !important;
-    display: flex !important;
-    justify-content: center !important;
-    align-items: center !important;
-    gap: 1.5rem !important;
-    margin: 2.2rem auto 0 !important;
-    width: 100% !important;
-    z-index: 2 !important;
+#contact form .input-box {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 1.4rem !important;
 }
